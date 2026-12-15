@@ -1,6 +1,6 @@
 # PausePrint
 
-[Open the live demo](https://whatever0148-cmd.github.io/PausePrint/)
+[Watch the captioned walkthrough](https://whatever0148-cmd.github.io/PausePrint/demo.mp4) · [Open the live demo](https://whatever0148-cmd.github.io/PausePrint/)
 
 A local poetry press for InnovArt. The space before a letter becomes part of its shape.
 
@@ -24,3 +24,7 @@ The editor allows 180 UTF16 units. Short lines work best. The print wraps after 
 ## Checks
 
 From this folder run `node --test test.js` with Node 24. Tests use built in modules and a simulated document. Browser layout and actual downloads require a manual check.
+
+## Walkthrough credits
+
+The clip uses the app’s own sample data, English captions, Google Gemini text to speech and original instrumental audio. Codex assisted with the script and production.
