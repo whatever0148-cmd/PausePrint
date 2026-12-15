@@ -1,5 +1,7 @@
 # PausePrint
 
+[Open the live demo](https://whatever0148-cmd.github.io/PausePrint/)
+
 A local poetry press for InnovArt. The space before a letter becomes part of its shape.
 
 1. Open index.html in a recent browser with scripting enabled. No install or server is needed.
